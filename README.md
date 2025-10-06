@@ -13,10 +13,6 @@ O documento reúne respostas completas sobre os principais tópicos estudados na
 
 Cada seção apresenta perguntas e respostas detalhadas sobre o funcionamento, benefícios, desafios e aplicações práticas desses serviços na nuvem.
 
-## 📄 Estrutura do Arquivo
-
-* `Questionario_Aula7_Computacao_em_Nuvem_Murilo.docx` → Documento principal contendo todas as respostas formatadas e organizadas por tema.
-
 ## 🧩 Tecnologias e Conceitos Abordados
 
 * Serverless / FaaS
